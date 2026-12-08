@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    height: 135vh;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+    margin: 5px;
+}
+.content{
+    border-radius: 10px;
+    background-color: rgb(226, 220, 213);
+    margin-left: 5px;
+    margin-right: 5px;
+    align-items: center;
+    gap: 5px;
+    height: 150px;
+    padding: 50px;
+    line-height: 25px;
+}
+.table{
+    border-radius:5px;
+    height: 30px;
+    width: 250px;
+    background-color: aliceblue ;
+    border:1px solid black;
+    justify-content: center;
+}
+
+.table1{
+    border-radius:8px;
+    height: 25px;
+    width: 100px;
+    border:1px solid black;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1175px;
+    display: flex;
+}
+.table2{
+    border-radius:8px;
+    border:1px solid black;
+    justify-content: center;
+    height: 25px;
+    padding-top: -800px;
+    width: 190px;
+    margin-left: 600px;
+    align-items: center;
+    margin-left: 1300px;
+    margin-top: -25px;
+}
+
+.contain{
+margin-top: 20px;
+margin-left: 5px;
+
+}
+.product{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 15px;
+    gap: 15px;
+    align-items: start;
+}
+
+.card{
+    width: 400x;
+    height: 370px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid black;
+    padding: 10px;
+    
+}
+
+.card img{
+      width: 200px;
+    height:220px;
+    display: block;
+    margin: 10px auto;
+    margin-top: -12px;
+    object-fit: contain;
+   
+}
+
+
+.name{
+    color: rgb(113, 110, 110);
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+.card h5{
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.rate{
+    color: rgb(213, 213, 9);
+    font-size: 20px;
+    margin: 5px;
+}
+
+.rate small{
+    color:rgb(113, 110, 110);
+    font-size:15px ;
+
+}
+
+.bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+.bottom b{
+    font-size: 15px;
+}
+
+.bottom button{
+    background-color: green;
+    color: white;
+    border-radius:5px ;
+    border: none;
+    padding: 5px 9px; 
+}
+
+
+
